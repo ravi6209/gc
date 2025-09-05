@@ -63,7 +63,8 @@ Open http://localhost:5173 in your browser to see it in action.
 ## 📁 Project Structure
 
 
-Gemni-clone/
+Gemini-clone/
+
 ├── public/
 │   └── screenshots/
 ├── src/
